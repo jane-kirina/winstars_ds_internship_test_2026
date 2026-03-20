@@ -13,9 +13,9 @@ Due to time constraints, having a plan is essential:
 - [x] CNN - 1.5–2h
 - [x] OOP structure - 1–2h
 - [x] Move to seperate py files - 30 mins
-- [ ] Write clean README
+- [x] Write clean README
 
-*Time spend: 3.5 hours*
+*Time spend: ~3 hours*
 
 ## Overview
 Dataset:
@@ -26,6 +26,62 @@ Dataset:
 Models:
 - scikit-learn for Random Forest
 - tensorflow / keras for NN and CNN
+
+## Key Ideas
+All models:
+- implement the same interface (train, predict)
+- are hidden behind a single wrapper (MnistClassifier)
+- can be used interchangeably
+
+## Project Structure
+task_1_image_classification
+- data
+    - mnist_train.csv
+    - mnist_test.csv
+- mnist_classifier
+    - interface.py
+    - mnist_classifier.py
+- models
+    - rf_model.py
+    - nn_model.py
+    - cnn_model.py
+- utils
+    - preprocessing.py
+    - train_evaluation.py
+    - ModelPersistence.py
+- main.py
+- task_1.ipynb
+
+### Utilities
+preprocessing.py:
+- normalization [0,1]
+- flattening for RF/NN
+- reshape for CNN
+train_evaluation.py:
+- training
+- prediction
+- accuracy calculation
+- model saving
+ModelPersistence.py
+- saving/loading models
+
+## Output
+- console comparison table
+- model_comparison.csv
+- saved models in saved_models
+    - rf_model.pkl
+    - nn_model.keras
+    - cnn_model.keras
+
+Results after learning:
+
+| algorithm | accuracy |
+| --------- | -------- |
+| cnn       | 0.98     |
+| nn        | 0.95     |
+| rf        | 0.92     |
+
+
 
 ### Architecture
 - `MnistClassifierInterface` - Abstract interface with:
