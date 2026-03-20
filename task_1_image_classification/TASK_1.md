@@ -13,10 +13,15 @@ Due to time constraints, having a plan is essential:
 - [x] CNN - 1.5–2h
 - [x] OOP structure - 1–2h
 - [x] Move to seperate py files - 30 mins
+- [ ] Write clean README
+
+*Time spend: 3.5 hours*
 
 ## Overview
-OpenML MNIST dataset(GitHub does not allow normal Git pushes with files over 100 MB, so the repo doesn't contain origin dataset):
-- https://www.kaggle.com/datasets/oddrationale/mnist-in-csv
+Dataset:
+- [OpenML MNIST dataset](https://www.kaggle.com/datasets/oddrationale/mnist-in-csv)
+
+*GitHub does not allow normal Git pushes with files over 100 MB, so the repo doesn't contain original dataset*
 
 Models:
 - scikit-learn for Random Forest
