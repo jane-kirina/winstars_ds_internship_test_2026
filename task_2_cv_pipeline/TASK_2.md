@@ -58,8 +58,6 @@ task_2_cv_pipeline
   - pipeline.py
 - main.py
 - task_2.ipynb
-- 
-TASK_2.md
 
 
 ## NER Model
@@ -87,8 +85,6 @@ Features:
 - train / validation split
 - basic augmentation
 - class mapping saved with model
-
----
 
 ## Pipeline
 Logic:

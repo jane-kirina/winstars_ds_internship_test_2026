@@ -50,8 +50,7 @@ Pipeline Logic
 
 # Datasets
 - Task 1: [OpenML MNIST dataset](https://www.kaggle.com/datasets/oddrationale/mnist-in-csv)
-- Task 2: [Animals-10](https://www.kaggle.com/datasets/alessiocorrado99/animals10):
-MNIST (Task 1)
+- Task 2: [Animals-10](https://www.kaggle.com/datasets/alessiocorrado99/animals10)
 
 *Datasets are not included due to size limitations in GitHub*
 

@@ -53,17 +53,17 @@ task_1_image_classification
 - task_1.ipynb
 
 ### Utilities
-preprocessing.py:
-- normalization [0,1]
-- flattening for RF/NN
-- reshape for CNN
-train_evaluation.py:
-- training
-- prediction
-- accuracy calculation
-- model saving
-ModelPersistence.py
-- saving/loading models
+- preprocessing.py:
+    - normalization [0,1]
+    - flattening for RF/NN
+    - reshape for CNN
+- train_evaluation.py:
+    - training
+    - prediction
+    - accuracy calculation
+    - model saving
+- ModelPersistence.py
+    - saving/loading models
 
 ## Output
 - console comparison table
@@ -80,7 +80,6 @@ Results after learning:
 | cnn       | 0.98     |
 | nn        | 0.95     |
 | rf        | 0.92     |
-
 
 
 ### Architecture
